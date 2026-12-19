@@ -1,0 +1,22 @@
+# 备考辅助资料 —— 私密目录排除
+.workbuddy/
+
+# 备份目录（含历史版本快照，不入仓）
+_backup/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Python / Node 临时产物
+__pycache__/
+*.pyc
+node_modules/
+package-lock.json
+
+# 本地环境
+.env
+.env.local
